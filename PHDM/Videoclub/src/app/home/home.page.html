@@ -1,0 +1,45 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Inicio</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <!-- Tarjeta de bienvenida -->
+  <ion-card>
+    <ion-card-header>
+      <ion-card-subtitle>Bienvenido a</ion-card-subtitle>
+      <ion-card-title>¡Videoclub!</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p>
+        ¡Videoclub es una aplicación desarrollada con Ionic.
+        Para acceder a la gestión del videoclub pulsa el siguiente botón:
+      </p>
+
+      <ion-button fill="clear" color="dark" routerLink = "/videoclub">
+        <ion-icon name="videocam" slot="start"></ion-icon>
+        Acceso a Videoclub
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Tarjeta de información -->
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Información sobre el autor</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p>Aplicación desarrollada por Sergio Ariza Amat.</p>
+
+      <ion-button fill="clear" color="dark" routerLink="/autor">
+        <ion-icon name="person" slot="start"></ion-icon>
+        Consultar información
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>

@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora avanzada</title>
+
+    <style type="text/css">
+        #pantalla {
+            border: 1px solid black;
+            width: 205px;
+            height: 30px;
+            text-align: right;
+            font-size: 20px;
+            padding: 5px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        table {
+            border: none;
+            background: none;
+        }
+
+        td {
+            padding: 2px;
+        }
+
+        input {
+            width: 48px;
+            height: 35px;
+            font-size: 16px;
+        }
+    </style>
+
+    <script type="text/javascript">
+
+        function limpiar() {
+            document.getElementById('pantalla').innerHTML = '';
+        }
+
+        function setValue(valor) {
+            var pantalla = document.getElementById('pantalla');
+
+            if (pantalla.innerHTML == 'ERROR') {
+                pantalla.innerHTML = '';
+            }
+
+            pantalla.innerHTML += valor;
+        }
+
+        function calcular() {
+            var pantalla = document.getElementById('pantalla');
+            var expresion = pantalla.innerHTML;
+
+            if (expresion == '') {
+                pantalla.innerHTML = 'ERROR';
+                return;
+            }
+
+            try {
+                var resultado = eval(expresion);
+
+                if (typeof resultado != 'number' || !isFinite(resultado)) {
+                    pantalla.innerHTML = 'ERROR';
+                } else {
+                    pantalla.innerHTML = resultado;
+                }
+
+            } catch (e) {
+                pantalla.innerHTML = 'ERROR';
+            }
+        }
+
+    </script>
+</head>
+
+<body>
+
+    <table>
+        <tr>
+            <td colspan="3">
+                <div id="pantalla"></div>
+            </td>
+            <td>
+                <input type="button" value="C" onclick="limpiar()">
+            </td>
+        </tr>
+        <tr>
+            <td><input type="button" value="7" onclick="setValue('7')"></td>
+            <td><input type="button" value="8" onclick="setValue('8')"></td>
+            <td><input type="button" value="9" onclick="setValue('9')"></td>
+            <td><input type="button" value="/" onclick="setValue('/')"></td>
+        </tr>
+
+        <tr>
+            <td><input type="button" value="4" onclick="setValue('4')"></td>
+            <td><input type="button" value="5" onclick="setValue('5')"></td>
+            <td><input type="button" value="6" onclick="setValue('6')"></td>
+            <td><input type="button" value="*" onclick="setValue('*')"></td>
+        </tr>
+
+        <tr>
+            <td><input type="button" value="1" onclick="setValue('1')"></td>
+            <td><input type="button" value="2" onclick="setValue('2')"></td>
+            <td><input type="button" value="3" onclick="setValue('3')"></td>
+            <td><input type="button" value="-" onclick="setValue('-')"></td>
+        </tr>
+
+        <tr>
+            <td><input type="button" value="0" onclick="setValue('0')"></td>
+            <td><input type="button" value="." onclick="setValue('.')"></td>
+            <td><input type="button" value="=" onclick="calcular()"></td>
+            <td><input type="button" value="+" onclick="setValue('+')"></td>
+        </tr>
+    </table>
+
+</body>
+</html>

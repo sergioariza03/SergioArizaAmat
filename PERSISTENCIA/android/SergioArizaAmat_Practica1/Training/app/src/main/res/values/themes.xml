@@ -1,0 +1,41 @@
+<resources>
+    <style name="Theme.Training" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/tr_orange</item>
+        <item name="colorOnPrimary">@color/tr_on_orange</item>
+        <item name="colorPrimaryContainer">@color/tr_orange_container</item>
+        <item name="colorOnPrimaryContainer">@color/tr_on_orange_container</item>
+        <item name="android:colorBackground">@color/tr_bg</item>
+        <item name="colorSurface">@color/tr_bg</item>
+        <item name="colorOnSurface">@color/tr_text</item>
+        <item name="colorOutline">@color/tr_outline</item>
+        <item name="android:statusBarColor">@color/tr_bg</item>
+        <item name="android:navigationBarColor">@color/tr_bg</item>
+
+        <!-- Formas redondeadas en toda la app -->
+        <item name="materialCardViewFilledStyle">@style/Widget.Training.Card</item>
+        <item name="materialButtonStyle">@style/Widget.Training.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Training.Button.Outlined</item>
+        <item name="textInputOutlinedStyle">@style/Widget.Training.TextInput</item>
+    </style>
+
+    <style name="Widget.Training.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">28dp</item>
+    </style>
+
+    <style name="Widget.Training.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="Widget.Training.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="Widget.Training.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+    </style>
+</resources>

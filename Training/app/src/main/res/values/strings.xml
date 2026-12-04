@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Training</string>
+    <string name="sets_progress">%1$d/%2$d</string>
+    <string name="error_exercise">Escribe el ejercicio</string>
+    <string name="error_reps">Escribe las repeticiones (mínimo 1)</string>
+    <string name="error_weight">Peso no válido</string>
+    <string name="no_sets_yet">Aún no has hecho ninguna serie</string>
+    <string name="last_set">%1$s, %2$s</string>
+    <string name="last_set_weight">%1$s, %2$s con %3$s kg</string>
+    <plurals name="reps_count">
+        <item quantity="one">%d repetición</item>
+        <item quantity="other">%d repeticiones</item>
+    </plurals>
+    <string name="profile_title">Perfil</string>
+    <string name="hello">Hola</string>
+    <string name="hello_name">Hola, %1$s</string>
+    <string name="profile_menu">Perfil</string>
+    <string name="hint_name">Nombre</string>
+    <string name="hint_goal">Objetivo de series por sesión</string>
+    <string name="hint_body_weight">Peso corporal</string>
+    <string name="helper_encrypted">Se guarda cifrado</string>
+    <string name="save">Guardar</string>
+    <string name="error_goal">El objetivo debe estar entre 1 y 50</string>
+    <string name="error_body_weight">Peso corporal no válido</string>
+    <string name="finish_session">Terminar sesión</string>
+    <string name="session_saved">Sesión guardada</string>
+    <string name="no_sets_to_save">No hay series que guardar</string>
+    <string name="no_last_session">Todavía no has guardado ninguna sesión</string>
+    <string name="last_session">Última sesión: %1$s · %2$s</string>
+    <plurals name="sets_count">
+        <item quantity="one">%d serie</item>
+        <item quantity="other">%d series</item>
+    </plurals>
+</resources>

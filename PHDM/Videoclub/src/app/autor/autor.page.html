@@ -1,0 +1,56 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Autor</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Información</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p>
+        Aplicación desarrollada por {{autor.name}}.
+        A continuación puede consultar más información sobre el autor.
+      </p>
+    </ion-card-content>
+
+    <!-- Botón Portfolio -->
+    <ion-button fill="clear" color="dark" routerLink="/portfolio">
+      <ion-icon name="book" slot="start"></ion-icon>
+      <ion-label>Portfolio</ion-label>
+    </ion-button>
+
+    <!-- Correo electrónico -->
+    <ion-item [href]="'mailto:' + autor.email">
+      <ion-icon name="mail" slot="start"></ion-icon>
+      <ion-label>
+        <strong>Correo:</strong> {{autor.email}}
+      </ion-label>
+    </ion-item>
+
+    <!-- Twitter -->
+    <ion-item href="www.linkedin.com/in/sergio-ariza-amat-1a03842bb" target="_blank">
+      <ion-icon name="logo-linkedin" slot="start"></ion-icon>
+      <ion-label>
+        <strong>Linkedin:</strong> {{autor.twitter}}
+      </ion-label>
+    </ion-item>
+
+    <!-- Teléfono -->
+    <ion-item [href]="'tel:' + autor.phone">
+      <ion-icon name="call" slot="start"></ion-icon>
+      <ion-label>
+        <strong>Teléfono:</strong> {{autor.phone}}
+      </ion-label>
+    </ion-item>
+
+  </ion-card>
+
+</ion-content>

@@ -1,0 +1,125 @@
+/* Imágenes del carrusel */
+.carousel-img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Texto del carrusel */
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.45);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 576px) {
+    .carousel-img {
+        height: 220px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 18px;
+    }
+
+    .carousel-caption p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+}
+
+/* Imágenes de las tarjetas */
+.card-img-top {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 576px) {
+    .card-img-top {
+        height: 320px;
+    }
+}
+
+.contacto-card {
+    border: none;
+    border-radius: 15px;
+    padding: 35px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contacto-card h4 {
+    color: #212529;
+    font-weight: 600;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.contacto-card .form-label,
+.contacto-card .col-form-label {
+    font-weight: 500;
+    color: #343a40;
+}
+
+.contacto-card .form-control,
+.contacto-card .form-select {
+    border-radius: 8px;
+    padding: 10px 12px;
+    border: 1px solid #ced4da;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.contacto-card .form-control:focus,
+.contacto-card .form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+.contacto-card textarea {
+    resize: vertical;
+}
+
+.contacto-card .btn {
+    padding: 9px 22px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.contacto-card .btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Presentación inferior */
+.contacto-info {
+    padding: 25px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+}
+
+.contacto-info h4 {
+    font-weight: 600;
+    color: #212529;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 576px) {
+    .contacto-card {
+        padding: 20px;
+    }
+
+    .contacto-card h4 {
+        font-size: 19px;
+    }
+
+    .contacto-card .btn {
+        margin-bottom: 8px;
+    }
+}
+
+

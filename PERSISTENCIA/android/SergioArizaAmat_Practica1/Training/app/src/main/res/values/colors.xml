@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="tr_orange">#FF7A1A</color>
+    <color name="tr_on_orange">#1A0F00</color>
+    <color name="tr_orange_container">#3A2412</color>
+    <color name="tr_on_orange_container">#FFDCC2</color>
+    <color name="tr_bg">#121212</color>
+    <color name="tr_text">#EDE0D4</color>
+    <color name="tr_outline">#8A7767</color>
+</resources>

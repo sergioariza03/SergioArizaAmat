@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validación de Formulario</title>
+    <style type="text/css">
+        body{
+            background-color: gray;
+            
+        }
+
+        #content{
+            width: 400px;
+            margin: 100px auto;
+            padding: 30px;
+            background-color: #ccc;
+            border: 2px solid silver;
+            text-align: center;    
+            border-radius: 15px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        input[type="button"] {
+            margin-top: 20px;
+            padding: 8px 20px;
+            cursor: pointer;
+            border-radius: 8px;
+                        font-family: 'Times New Roman', Times, serif;
+
+        }
+         .error {
+            color: red;
+            display: none;
+            margin-top: 5px;
+        }
+        
+         #correcto {
+            color: green;
+            display: none;
+            margin-top: 15px;
+        }
+    </style>
+
+    <script type="text/javascript">
+        function validar(){
+            var usuario = document.getElementById('usuario');
+            var password = document.getElementById('password');
+
+            var errorUsuario = document.getElementById('errorUsuario');
+            var errorPassword = document.getElementById('errorPassword');
+            var correcto = document.getElementById('correcto')
+
+            errorUsuario.style.display = 'none';
+            errorPassword.style.display = 'none';
+            correcto.style.display = 'none';
+
+            var hayError = false;
+
+            if(usuario.value == ''){
+                errorUsuario.innerHTML = 'El usuario es obligatorio';
+                errorUsuario.style.display = 'block';
+                hayError = true;
+            } else if(usuario.value.length < 3){
+                errorUsuario.innerHTML = 'El usuario debe tener al menos 3 caracteres';
+                errorUsuario.style.display = 'block';
+                hayError = true;
+            }
+
+            if(password.value == ''){
+               errorPassword.innerHTML = 'La contraseña es obligatoria';
+               errorPassword.style.display = 'block';
+               hayError = true; 
+            } else if(password.value.length < 3){
+                errorPassword.innerHTML = 'La contraseña debe tener al menos 3 caracteres';
+                errorPassword.style.display = 'block';
+                hayError = true;
+            }
+
+            if(!hayError){
+                correcto.style.display = 'block';
+            }
+
+        }
+    </script>
+</head>
+<body>
+    <div id="content">
+        <form>
+            <label for="usuario">Usuario: </label>
+            <input type="text" name="usuario" id="usuario">
+
+            <br>
+            <div id="errorUsuario" class="error"></div>
+            <br>
+            <label for="password">Contraseña: </label>
+            <input type="password" id="password" name="password">
+            <br>
+            <div id="errorPassword" class="error"></div>
+            <br>
+            <input type="button" value="Entrar" onclick="validar()">
+            <br>
+            <br>
+            <div id="correcto">¡Validación correcta!</div>
+        </form>
+    </div>
+</body>
+</html>

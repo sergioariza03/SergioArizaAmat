@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora sencilla</title>
+    <script type="text/javascript">
+        function obtenerValores(){
+            var v1 = document.getElementById('operando1').value;
+            var v2 = document.getElementById('operando2').value;
+
+            if(v1 == "" || v2 == ""){
+                alert("Debes introducir un valor en cada operando");
+                return null;
+            }
+
+            var num1 = parseFloat(v1);
+            var num2 = parseFloat(v2);
+
+             if (!isFinite(num1) || !isFinite(num2)) {
+                alert("Debes introducir valores numéricos válidos");
+                return null;
+            }
+
+            return [num1, num2];
+        }
+
+        function sumar(){
+            var operandos = obtenerValores();
+
+            if(operandos == null){
+                return;
+            }
+
+            var res = operandos[0] + operandos[1];
+
+            document.getElementById('resultado').innerHTML = res;
+        }
+
+        function restar(){
+
+            var operandos = obtenerValores();
+
+            if(operandos == null){
+                return;
+            }
+
+            var res = operandos[0] - operandos[1];
+
+            document.getElementById('resultado').innerHTML = res;
+
+        }
+
+        function multiplicar(){
+
+            var operandos = obtenerValores();
+
+            if(operandos == null){
+                return;
+            }
+
+            var res = operandos[0] * operandos[1];
+
+            document.getElementById('resultado').innerHTML = res;
+
+        }
+
+        function dividir(){
+
+            var operandos = obtenerValores();
+
+            if(operandos == null){
+                return;
+            }
+
+            var res = operandos[0] / operandos[1];
+
+            if(!isFinite(res)){
+                alert("El resultado de la división no es válido");
+                return;
+            }
+
+            document.getElementById('resultado').innerHTML = res;
+
+        }
+        
+    </script> 
+</head>
+<body>
+    <header>
+        <h1>CALCULADORA SENCILLA</h1>
+    </header>
+    <article>
+        <div>
+            Operando 1:
+            <input type="text" id="operando1">
+            <br><br>
+            Operando 2:
+            <input type="text" id="operando2">
+        </div>
+        <br><hr>
+        <div>
+            Resultado:
+            <span id="resultado"></span>
+        </div>
+        <br><br>
+        <div>
+            <input type="button" value="Suma" onclick="sumar()">
+            <input type="button" value="Resta" onclick="restar()">
+            <input type="button" value="Multiplicación" onclick="multiplicar()">
+            <input type="button" value="División" onclick="dividir()">
+        </div>
+    </article>
+</body>
+</html>

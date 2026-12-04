@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2.2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* xs*/
+        .top { background-color: yellow; }
+        .a, .b, .c { background-color: red; }
+        .left, .right { background-color: yellow; }
+
+        /* sm+*/
+        @media (min-width: 576px) {
+        .top { background-color: orange; }
+        .b, .c { background-color: cyan; }
+        }
+
+        /* md+*/
+        @media (min-width: 768px) {
+        .top { background-color: lime; }
+        .a { background-color: cyan; }
+        }
+    </style>
+</head>
+<body>
+    <br>
+    <br>
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="col-12 top text-center text-md-start py-2">Top</div>
+        </div>
+        <div class="row">
+            <div class="col-12 col-md-4 a text-center text-md-start py-2">A</div>
+            <div class="col-12 col-sm-6 col-md-4 b text-center py-2">B</div>
+            <div class="col-12 col-sm-6 col-md-4 c text-center text-md-end py-2">C</div>
+        </div>
+        <div class="row">
+            <div class="col-12 col-md-6 left text-center text-md-start py-2">Left</div>
+            <div class="col-12 col-md-6 right text-center text-md-end py-2">Right</div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html>

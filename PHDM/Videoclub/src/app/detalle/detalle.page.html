@@ -1,0 +1,32 @@
+
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/videoclub"></ion-back-button>
+    </ion-buttons>
+
+    <ion-title>{{ pelicula()?.title }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  @if (pelicula(); as peliculaActual) {
+    <ion-card>
+
+      <ion-img [src]="'assets/posters/' + peliculaActual.poster"></ion-img>
+
+      <ion-card-header>
+        <ion-card-title>{{ peliculaActual.title }}</ion-card-title>
+      </ion-card-header>
+
+      <ion-card-content>
+        <p><strong>Año:</strong> {{ peliculaActual.year }}</p>
+        <p><strong>Director:</strong> {{ peliculaActual.director }}</p>
+
+        <p><strong>Sinopsis:</strong></p>
+        <p>{{ peliculaActual.synopsis }}</p>
+      </ion-card-content>
+
+    </ion-card>
+  }
+</ion-content>

@@ -1,0 +1,75 @@
+
+body {
+    font-size: 10pt;
+    padding: 5px;
+}
+
+header {
+    clear: left;
+    width: 100%;
+    background-color: #005682;
+    margin-bottom: 5px;
+    padding: 10px 5px;
+    vertical-align: middle;
+    font-size: 16pt;
+    color: white;
+}
+
+header img {
+    padding: 1px 20px;
+    height: 50px;
+    vertical-align: middle;
+}
+
+nav {
+    clear: left;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.navElement {
+    float: left;
+    background-color: #f0f0f0;
+    padding: 3px 10px;
+    margin-bottom: 5px;
+    margin-right: 5px;
+}
+
+.navElement:hover {
+    background-color: #005682;
+    color: white;
+}
+
+.navElement a {
+    color: black;
+    text-decoration: none;
+}
+
+.navElement a:hover {
+    color: white;
+}
+
+.visited {
+    background-color: #005682;
+}
+
+.visited a{
+    color: white;
+}
+
+article {
+    clear: left;
+    width: 100%;
+}
+
+article p {
+    padding: 5px 10px;
+    text-align: justify;
+}
+
+footer {
+    clear: left;
+    width: 100%;
+    background-color: #f0f0f0;
+    color: gray;
+}
